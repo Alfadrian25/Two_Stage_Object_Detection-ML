@@ -35,7 +35,7 @@ Repository ini berisi materi dan implementasi tentang **Two Stage Object Detecti
 
 ---
 
-👨‍🎓 Video Presentasi
+## Video Presentasi
 
 (https://youtu.be/05ZwYJ9Lttg?si=742c4GF_QJ--xcQu)
 
@@ -43,8 +43,8 @@ Repository ini berisi materi dan implementasi tentang **Two Stage Object Detecti
 
 ⭐ Anggota Kelompok
 
-Alfadrian Januarsyah (231001067)
-Tasri Zulfitriyati (231001074)
+- Alfadrian Januarsyah (231001067)
+- Tasri Zulfitriyati (231001074)
 
 ---
 
