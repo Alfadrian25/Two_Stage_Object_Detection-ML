@@ -35,6 +35,19 @@ Repository ini berisi materi dan implementasi tentang **Two Stage Object Detecti
 
 ---
 
+👨‍🎓 Video Presentasi
+
+(https://youtu.be/05ZwYJ9Lttg?si=742c4GF_QJ--xcQu)
+
+---
+
+⭐ Anggota Kelompok
+
+Alfadrian Januarsyah (231001067)
+Tasri Zulfitriyati (231001074)
+
+---
+
 ## 📂 Isi Project
 
 ```bash
@@ -55,16 +68,3 @@ Label kelas objek
 Confidence score
 
 ---
-
-👨‍🎓 Video Presentasi
-
-(https://youtu.be/05ZwYJ9Lttg?si=742c4GF_QJ--xcQu)
-
----
-
-⭐ Anggota Kelompok
-
-Alfadrian Januarsyah (231001067)
-Tasri Zulfitriyati (231001074
-
-)
